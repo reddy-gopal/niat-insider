@@ -2,8 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { CircleUser } from 'lucide-react';
 
-export const BOOK_SLOT_URL =
-  'https://docs.google.com/forms/d/14VcKHM6JR_8I3u51IxcbPRRH9siwtLyOH3A21BpWTnE/viewform?edit_requested=true';
+import { BOOK_SLOT_URL } from '../data/constants';
 
 // ─── PERSPECTIVE: Student / Visitor ──────────────────────────────────────────
 //   type: 'sent'     → RIGHT  green bubble  (student = "you", no avatar)
